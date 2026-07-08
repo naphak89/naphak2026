@@ -50,12 +50,7 @@ export function HeroSection() {
           width="30"
           id="dottedGrid"
         >
-          <circle
-            fill="rgba(16, 16, 16, 0.3)"
-            r="1"
-            cy="2"
-            cx="2"
-          ></circle>
+          <circle fill="rgba(16, 16, 16, 0.3)" r="1" cy="2" cx="2"></circle>
         </pattern>
       </defs>
       <rect fill="url(#dottedGrid)" height="100%" width="100%"></rect>

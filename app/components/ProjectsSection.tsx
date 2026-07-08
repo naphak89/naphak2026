@@ -19,6 +19,15 @@ interface Project {
 
 const projects: Project[] = [
   {
+    title: "born.designs",
+    year: "2026",
+    color: "from-neutral-200 to-neutral-300",
+    imageColor: "bg-neutral-300",
+    image: "/projectPictures/borndesigns.jpg",
+    mainPicture: "/mainProjectPictures/borndesignsMainPic.png",
+    link: "https://design.naphak.com",
+  },
+  {
     title: "CircleTicket",
     year: "2025",
     color: "from-neutral-200 to-neutral-300",
